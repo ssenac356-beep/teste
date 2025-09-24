@@ -32,5 +32,5 @@ app.post("/users", (req, res) => {
 
 // Iniciar servidor
 app.listen(3000, () => {
-    console.log("Servidor rodando na porta 3000");
+    console.log("Servidor rodando na porta 3000!");
 });
