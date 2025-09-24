@@ -1,0 +1,3 @@
+##buscar todos os usuarios
+
+GET http://localhost:3000/users
